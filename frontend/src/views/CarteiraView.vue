@@ -5,7 +5,7 @@
 </template>
 
 <script setup>
-import CarteiraClientes from '../components/CarteiraClientes.Vue'
+import CarteiraClientes from '../components/CarteiraClientes.vue'
 import { useUploadStore } from '../stores/uploadStore.js'
 
 const uploadStore = useUploadStore()
