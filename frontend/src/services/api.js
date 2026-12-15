@@ -4,7 +4,7 @@
 // ============================================================================
 import axios from 'axios' // axios: biblioteca que faz chamadas HTTP (GET, POST...) de forma simples
 
-const BASE = (import.meta.env.VITE_API_URL || 'http://localhost:8080/api').replace(/\/+$/, '') // endereço da API (vem do .env), sem "/" no final
+const BASE = (import.meta.env.VITE_API_URL || 'https://cti-insigths-ind.onrender.com/api').replace(/\/+$/, '') // endereço da API (vem do .env), sem "/" no final
 
 export const api = axios.create({ baseURL: BASE, timeout: 60000 }) // cria a conexão: todo pedido começa em BASE e espera até 60 s
 
