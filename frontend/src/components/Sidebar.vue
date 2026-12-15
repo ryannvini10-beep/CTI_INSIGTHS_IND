@@ -45,6 +45,15 @@ import { RouterLink, RouterView } from 'vue-router'
             <span>Upload</span>
           </RouterLink>
 
+          <!-- CARTEIRA -->
+          <RouterLink
+            to="/app/carteira"
+            active-class="bg-[#2563EB] text-white shadow-sm"
+            class="mt-[8px] flex h-[28px] w-full items-center gap-[10px] rounded-[5px] px-[10px] text-[15px] font-medium text-slate-500 transition hover:bg-blue-50 hover:text-[#2563EB]"
+          >
+            <span>Carteira</span>
+          </RouterLink>
+
         </nav>
 
         <!-- USUÁRIO -->

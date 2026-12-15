@@ -13,6 +13,7 @@ import Sidebar from '../components/Sidebar.vue'
 import Upload from '../views/Upload.vue'
 import Dashboard from '../views/Dashboard.vue'
 import Relatorio from '../views/Relatorio.vue'
+import Carteira from '../views/CarteiraView.vue'
 
 const routes = [
   {
@@ -49,7 +50,12 @@ const routes = [
         path: 'relatorio',
         name: 'Relatorio',
         component: Relatorio
-      }
+      },
+      {
+        path: 'carteira',
+        name: 'Carteira',
+        component: Carteira
+},
     ]
   }
 ]
