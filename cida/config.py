@@ -18,7 +18,7 @@ def database_url() -> URL:                                     # função: devol
         username=os.getenv("DB_USER", ""),         # usuário do Neon
         password=os.getenv("DB_PASSWORD", ""), # senha do Neon
         host=os.getenv("DB_HOST", ""),  # servidor do Neon
-        port=int(os.getenv("DB_PORT", "5432")),                # porta padrão do PostgreSQL
-        database=os.getenv("DB_NAME", "neondb"),               # nome do banco no Neon
+        port=int(os.getenv("DB_PORT", " ")),                # porta padrão do PostgreSQL
+        database=os.getenv("DB_NAME", " "),               # nome do banco no Neon
         query={"sslmode": os.getenv("DB_SSLMODE", "require")}, # sslmode=require: o Neon exige conexão criptografada
     )                                                          # fecha o bloco
